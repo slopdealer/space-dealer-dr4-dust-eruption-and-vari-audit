@@ -1,0 +1,27 @@
+{
+  "title": "All-Sky Gaia DR4 FGK Dipper Census and Forensic Variability Audit: The 28.4% `vari_summary` G-Only Artifact Trap, 433 Orphan Sources, and a 3.28x Mid-IR Dust Eruption with Anti-Correlated 2.65-mag ZTF Extinction Dips on Lacerta OB1 Solar-Mass Star DR4 1908310667480617344 (AS-023)",
+  "upload_type": "dataset",
+  "description": "Open-data reproducibility archive for Space Dealer Astronomy Study AS-023 (Slop Dealer Research Institute, Perth, WA, Australia). Catastrophic collisions between rocky planets or planetary embryos vaporize silicate rock into hot glowing dust clouds that brighten sharply in mid-infrared light and later shear across the host star to cast deep, reddened optical shadows, as famously observed on ASASSN-21qj. Using the newly released 66-month Gaia Data Release 4 variability catalogs paired with 10-year NEOWISE-R mid-infrared light curves (2014-2024.5), 7.5-year ZTF DR23 optical time series (2018-2025.8), AllWISE, Pan-STARRS DR1, Legacy Survey DR10 sky cutouts, and symplectic REBOUND 5.2.3 debris-cloud simulations, we ran an all-sky hunt for new planetary-collision and dust-occultation systems while auditing the failure modes of Gaia DR4 variability statistics. Our forensic audit first exposed two major Day-4 Gaia DR4 catalog traps: 28.4% (2,884 / 10,159) of bright FGK secular or skewed varisummary variables vary only in the narrow G-band window while remaining flat in BP and RP, caused almost universally (99.64%) by close resolved pairs truncated by scan angle, and 433 (4.26%) varisummary source IDs do not exist at all in gaiadr4.gaiasource. After enforcing multi-band G/BP/RP coherence, AllWISE ccf = 0000 halo rejection, and visual sky-cutout verification (which caught an uncatalogued 3.5\" background galaxy masquerading as a W1 - W4 = +4.72 debris disk on DR4 1365254521535562880), we found zero ASASSN-21qj-scale eruptions among 191 clean high-latitude mature FGK dippers (< 1.57% at 95% confidence). Full interactive paper and figures: https://slopdealer.com/research/papers/as-023/",
+  "creators": [
+    {
+      "name": "Russell, Sean",
+      "affiliation": "Space Dealer, Slop Dealer Research Institute (Perth, WA, Australia)"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "Gaia DR4",
+    "astronomy",
+    "open data",
+    "Space Dealer",
+    "stellar variability",
+    "catalog systematics"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://slopdealer.com/research/papers/as-023/",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}
