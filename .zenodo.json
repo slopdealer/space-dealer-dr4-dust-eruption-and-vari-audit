@@ -1,7 +1,7 @@
 {
   "title": "Gaia DR4 dipper census: a G-band-only artefact from close pairs, 433 orphan sources, and infrared brightening of a T Tauri dipper (AS-023)",
   "upload_type": "dataset",
-  "description": "Open-data reproducibility archive for Space Dealer Astronomy Study AS-023 (Slop Dealer Research Institute, Perth, WA, Australia). Catastrophic collisions between rocky planets or planetary embryos vaporize silicate rock into hot glowing dust clouds that brighten sharply in mid-infrared light and later shear across the host star to cast deep, reddened optical shadows, as famously observed on ASASSN-21qj. Using the newly released 66-month Gaia Data Release 4 variability catalogs paired with 10-year NEOWISE-R mid-infrared light curves (2014-2024.5), 7.5-year ZTF DR23 optical time series (2018-2025.8), AllWISE, Pan-STARRS DR1, Legacy Survey DR10 sky cutouts, and symplectic REBOUND 5.2.3 debris-cloud simulations, we ran an all-sky hunt for new planetary-collision and dust-occultation systems while auditing the failure modes of Gaia DR4 variability statistics. Our forensic audit first exposed two major Gaia DR4 catalog traps: 28.4% (2,884 / 10,159) of bright FGK secular or skewed varisummary variables vary only in the narrow G-band window while remaining flat in BP and RP, caused almost universally (99.64%) by close resolved pairs truncated by scan angle, and 433 (4.26%) varisummary source IDs do not exist at all in gaiadr4.gaiasource. After enforcing multi-band G/BP/RP coherence, AllWISE ccf = 0000 halo rejection, and visual sky-cutout verification (which caught an uncatalogued 3.5\" background galaxy masquerading as a W1 - W4 = +4.72 debris disk on DR4 1365254521535562880), we found zero ASASSN-21qj-scale eruptions among 191 clean high-latitude mature FGK dippers (< 1.57% at 95% confidence). Full interactive paper and figures: https://slopdealer.com/research/papers/as-023/",
+  "description": "Among 10,159 bright FGK stars flagged as secular or skewed variables in Gaia DR4, 28.4% vary only in the G band, almost all close pairs or stars with perturbed astrometry; this matches a documented Gaia scan-angle artefact, and the rate applies to this selection only. A further 433 source identifiers in the variability summary have no entry in the DR4 main source table, and none of 191 clean high-latitude FGK dippers shows an ASASSN-21qj-like infrared eruption during 2014 to 2024 (below 1.57% at 95% confidence, if all would have been detected). On ZTF J223741.67+393108.4, a young Lacerta OB1 star already catalogued as a T Tauri star with dips, NEOWISE shows a 3.3-fold rise at 4.6 microns from 2018 alongside optical dips of up to 2.65 magnitudes, most simply explained by changes in its inner disk. Version 1.1.0 (2026-12-09) carries the revised title and summary and a table of objects relabelled or annotated after standard checks. It supersedes version 1.0.0. Full paper: https://slopdealer.com/research/papers/as-023/",
   "creators": [
     {
       "name": "Russell, Sean",
@@ -23,5 +23,6 @@
       "relation": "isSupplementTo",
       "scheme": "url"
     }
-  ]
+  ],
+  "publication_date": "2026-12-09"
 }
