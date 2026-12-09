@@ -1,14 +1,14 @@
 {
   "study_id": "AS-023",
   "files": {
-    "data/as023_226_high_b_dippers_neowise_vetted.csv": "d06a75cb94302c9aab83953f3549b8a3456abf9b05d720c91bad9b74e42d9eef",
-    "data/as023_forensic_showcase_and_impostors.csv": "609ee9990e2c00b152337f0ec75e0df04cbdecd9751b3382aea8d243825d83fd",
-    "data/as023_summary.json": "d89fdbe555575f32b7f15ead63320d53b3fa1a21a0869fe31d82c5fbce012504",
-    "data/asassn21qj_control_neowise_planck_evolution.csv": "e30aa6e734251bf7de08d9ff00b3530ac8833ca9ffd8622ff5872234c6f0bb37",
-    "data/dr4_1908310667480617344_neowise_planck_evolution.csv": "b48ff191eb2fcd21c2bcba5ac38cf7e9cbf6f8f79addc37d535992a560e0d24a",
-    "data/dr4_1908310667480617344_ztf_dr23_clean.csv": "51c2234a498f8faca7cf2e2593f2c8b8b1acdb26334b670534cb62f2150c6d66",
-    "data/dr4_vari_summary_433_orphan_ids.csv": "ecd31a2567f56d07aba33d3cd0c2a4d3361666199501952c1a5d9efe1ee15f2c",
-    "data/dr4_vari_summary_gonly_trap_by_gmag.csv": "6530fe23723f92de7a17bd018b03fd8cdf1239a90545aeb292b9a2d9bd0f639f",
+    "data/as023_226_high_b_dippers_neowise_vetted.csv": "12a434afdf279608112ad5865beef59f76520759bf29b09a65a92c3137ca9af2",
+    "data/as023_forensic_showcase_and_impostors.csv": "01ebee1fbe81a18593105e56b9e5671f90e138eee59378aea79f48b3baacfe50",
+    "data/as023_summary.json": "0ed7dc81c7966e5f0ee12029abc02ab8e64cc25bb521a022715836df5e74230c",
+    "data/asassn21qj_control_neowise_planck_evolution.csv": "275b924dbd5086ceb5caa47e0267d29c01aae853291d8e1ca8d669b9c4470b75",
+    "data/dr4_1908310667480617344_neowise_planck_evolution.csv": "870a954a9707337ae312f874fc30041c735d359b85035880d84ecf7027e7a3cf",
+    "data/dr4_1908310667480617344_ztf_dr23_clean.csv": "91e9fba1ff4ba5cc634b67663347f830dceba076410831b3ceddcad0661f9608",
+    "data/dr4_vari_summary_433_orphan_ids.csv": "f6eb4faa3d3c16be6790bab0a7b76f72715d1c20cf9caac7fa2816c8b72bf19e",
+    "data/dr4_vari_summary_gonly_trap_by_gmag.csv": "22b67af1a012bd2aca99562ce4aea13316d88216314a18a70c4514b30972bc78",
     "figures/fig1_as023_1908_dust_eruption_and_ztf_dips.png": "4551814cff572ed43cfafdad220f6ba62305d33b67428f83fe1268e7f3320a9e",
     "figures/fig2_as023_vari_summary_gonly_trap_and_census.png": "d4ead671ab19180718145223e82f16cf0cae7cf2fdeca51af0f3e293af1aa2cb"
   }
