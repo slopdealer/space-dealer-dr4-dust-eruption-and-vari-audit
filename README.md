@@ -8,6 +8,8 @@
 
 > **Literature update (9 December 2026).** Prior designations are credited for 3 catalogued objects. See the [notice at the end of this file](#literature-update-9-december-2026) and `data/prior_identifications_20261209.csv`. The text, tables and figures of this release are otherwise unchanged, and the archived Zenodo record predates this notice.
 
+> **Standard checks notice (9 December 2026).** A note is added for 1 object. See the [notice in this file](#standard-checks-notice-9-december-2026) and `data/standard_checks_20261209.csv`. The text, tables and figures of this release are otherwise unchanged, and the archived Zenodo record predates this notice.
+
 ## Key Findings
 
 1. **The Gaia DR4 `vari_summary` G-Only Close-Pair Artifact Trap (`28.4%`):** Across all `10,159` bright (`G <= 15`) FGK stars with `trimmed_range_mag_g_fov >= 0.20` and secular or skewed variability flags in `gaiadr4.vari_summary`, `2,884` (`28.4%`) are `G`-only artifacts (`max(Delta BP/Delta G, Delta RP/Delta G) < 0.35`). Among the `2,472` present in `gaiadr4.gaia_source`, `2,463/2,472` (`99.64%`) carry `ipd_frac_multi_peak > 0`, `RUWE >= 1.4`, `RUWE = NaN` (2-parameter astrometry), or `ipd_gof_harmonic_amplitude >= 0.1` (`OR = 40.85` for `ipd >= 10`, `p < 1e-300`), jumping from `13.4%` at `G = 11.0-12.5` to `34.9%` across the `G = 13.0` window-class transition.
@@ -30,6 +32,14 @@ An error was found in the automated SIMBAD lookup used across this programme: it
 | `1908310667480617344` | Lacerta OB1 Dust Eruptor | ZTF J223741.67+393108.4 | RS CVn variable | 8 | Under Review (Known Object). Catalogued as a T Tauri star with dips in AAVSO VSX (TTS/ROT+DIP). |
 | `1751560166654211968` | ASASSN-V J205126.55+104809.1 | ATO J312.8606+10.8024 | emission-line star | 2 | Status unchanged. |
 | `5641622410126712704` | ASASSN-V J085052.79-302319.0 | ATO J132.7199-30.3886 | variable star | 1 | Status unchanged. |
+
+## Standard checks notice (9 December 2026)
+
+Every catalogue object of this programme has been re-examined with a set of standard astronomical checks: orbit and velocity consistency, lens geometry, contamination of the image by neighbouring sources, and comparison with catalogues published by other groups. 1 object of this study is affected: for **1** a note is added and the status is unchanged. The text, tables and figures of this release are otherwise unchanged from the original publication. Machine-readable copy: `data/standard_checks_20261209.csv`. The corrected object catalogue is at https://slopdealer.com/research/catalog/.
+
+| Gaia DR4 source ID | Name in this study | Status | Note |
+| --- | --- | --- | --- |
+| `1908310667480617344` | Lacerta OB1 Dust Eruptor | Unchanged: Under Review (Known Object) | Catalogued as a T Tauri star with dips in AAVSO VSX, as a young cluster member (Kounkel and Covey 2019) and as a ZTF periodic variable (Chen et al. 2020); the 2018 to 2025 infrared brightening and dips are our measurements. A TESS eclipsing binary is catalogued at this position (Kostov et al. 2025, ApJS 279, 50; match at 0.0 arcsec). The eclipses may come from this star or from a neighbour in the same TESS pixel. |
 
 ## Acknowledgements
 
