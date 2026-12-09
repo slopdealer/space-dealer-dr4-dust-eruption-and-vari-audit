@@ -1,0 +1,4 @@
+gaia_dr4_source_id,name_in_study,simbad_identifier,simbad_type,simbad_references,match_arcsec,status_original,status_now,note,named_in_original_text_as,also_reported_in_earlier_study
+1908310667480617344,Lacerta OB1 Dust Eruptor,ZTF J223741.67+393108.4,RS CVn variable,8,0.09,Gold Discovery,Gold Discovery,"Catalogued in SIMBAD as ZTF J223741.67+393108.4 (RS CVn variable, 8 references).",,
+1751560166654211968,ASASSN-V J205126.55+104809.1,ATO J312.8606+10.8024,emission-line star,2,0.12,Gold Discovery,Gold Discovery,"Catalogued in SIMBAD as ATO J312.8606+10.8024 (emission-line star, 2 references).",,
+5641622410126712704,ASASSN-V J085052.79-302319.0,ATO J132.7199-30.3886,variable star,1,0.11,Gold Discovery,Gold Discovery,"Catalogued in SIMBAD as ATO J132.7199-30.3886 (variable star, 1 reference).",,
