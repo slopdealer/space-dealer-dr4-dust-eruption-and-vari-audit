@@ -10,6 +10,7 @@
     "data/dr4_vari_summary_433_orphan_ids.csv": "f6eb4faa3d3c16be6790bab0a7b76f72715d1c20cf9caac7fa2816c8b72bf19e",
     "data/dr4_vari_summary_gonly_trap_by_gmag.csv": "22b67af1a012bd2aca99562ce4aea13316d88216314a18a70c4514b30972bc78",
     "figures/fig1_as023_1908_dust_eruption_and_ztf_dips.png": "4551814cff572ed43cfafdad220f6ba62305d33b67428f83fe1268e7f3320a9e",
-    "figures/fig2_as023_vari_summary_gonly_trap_and_census.png": "d4ead671ab19180718145223e82f16cf0cae7cf2fdeca51af0f3e293af1aa2cb"
+    "figures/fig2_as023_vari_summary_gonly_trap_and_census.png": "d4ead671ab19180718145223e82f16cf0cae7cf2fdeca51af0f3e293af1aa2cb",
+    "data/catalogue_audit_20261211.csv": "5b9f9a2ab28e5b0c7195778eef2b87340206544ea0b769355cf8b5956c3bc783"
   }
 }
