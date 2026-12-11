@@ -1,5 +1,7 @@
 # Gaia DR4 dipper census: a G-band-only artefact from close pairs, 433 orphan sources, and infrared brightening of a T Tauri dipper (AS-023)
 
+Zenodo DOI (latest version): [10.5281/zenodo.24930446](https://doi.org/10.5281/zenodo.24930446)
+
 > **Wording revised 9 December 2026.** The title and summary now state what was measured and credit earlier work. Earlier archived versions keep the title they were published under.
 
 **Author:** Sean Russell (Space Dealer, Slop Dealer Research Institute, Perth, WA, Australia)  
