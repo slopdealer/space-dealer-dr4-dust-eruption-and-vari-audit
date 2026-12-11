@@ -10,6 +10,8 @@
 
 > **Standard checks notice (9 December 2026).** A note is added for 1 object. See the [notice in this file](#standard-checks-notice-9-december-2026) and `data/standard_checks_20261209.csv`. The text, tables and figures of this release are otherwise unchanged. Archived versions before 1.1.0 predate this notice.
 
+> **Catalogue audit notice (11 December 2026).** 1 object is now under review because catalogues classify it differently; 1 object gets a correction or a credit to earlier catalogue entries, with its status unchanged. See the [notice in this file](#catalogue-audit-notice-11-december-2026) and `data/catalogue_audit_20261211.csv`. The archived versions before this one predate the notice.
+
 ## Key Findings
 
 1. **The Gaia DR4 `vari_summary` G-Only Close-Pair Artifact Trap (`28.4%`):** Across all `10,159` bright (`G <= 15`) FGK stars with `trimmed_range_mag_g_fov >= 0.20` and secular or skewed variability flags in `gaiadr4.vari_summary`, `2,884` (`28.4%`) are `G`-only artifacts (`max(Delta BP/Delta G, Delta RP/Delta G) < 0.35`). Among the `2,472` present in `gaiadr4.gaia_source`, `2,463/2,472` (`99.64%`) carry `ipd_frac_multi_peak > 0`, `RUWE >= 1.4`, `RUWE = NaN` (2-parameter astrometry), or `ipd_gof_harmonic_amplitude >= 0.1` (`OR = 40.85` for `ipd >= 10`, `p < 1e-300`), jumping from `13.4%` at `G = 11.0-12.5` to `34.9%` across the `G = 13.0` window-class transition.
@@ -39,7 +41,18 @@ Every catalogue object of this programme has been re-examined with a set of stan
 
 | Gaia DR4 source ID | Name in this study | Status | Note |
 | --- | --- | --- | --- |
-| `1908310667480617344` | Lacerta OB1 Dust Eruptor | Unchanged: Under Review (Known Object) | Catalogued as a T Tauri star with dips in AAVSO VSX, as a young cluster member (Kounkel and Covey 2019) and as a ZTF periodic variable (Chen et al. 2020); the 2018 to 2025 infrared brightening and dips are our measurements. A TESS eclipsing binary is catalogued at this position (Kostov et al. 2025, ApJS 279, 50; match at 0.0 arcsec). The eclipses may come from this star or from a neighbour in the same TESS pixel. |
+| `1908310667480617344` | Lacerta OB1 Dust Eruptor | Unchanged: Under Review (Known Object) | Catalogued as a T Tauri star with dips in AAVSO VSX, as a young cluster member (Kounkel and Covey 2019) and as a ZTF periodic variable (Chen et al. 2020); the 2018 to 2025 infrared brightening and dips are our measurements. This position is in the Kostov et al. (2025, ApJS 279, 50) list of TESS targets selected by machine learning for possible eclipses; that list is not a catalogue of confirmed eclipsing binaries (corrected 11 December 2026). |
+
+## Catalogue audit notice (11 December 2026)
+
+Every published object was checked again against SIMBAD, the Gaia DR3 variability, classification and orbit tables, AAVSO VSX, ASAS-SN, the ZTF and ATLAS variable catalogues, the Multiple Star Catalog, the Washington Double Star Catalog, SB9, Milliquas, the Kepler and TESS eclipsing-binary catalogues, a position sweep of recent VizieR catalogues and Zenodo. 1 object is now under review because catalogues classify it differently; 1 object gets a correction or a credit to earlier catalogue entries, with its status unchanged.
+
+Machine-readable copy: `data/catalogue_audit_20261211.csv`. The corrected object catalogue is at https://slopdealer.com/research/catalog/.
+
+| Gaia DR4 source ID | Name in this study | Status | What the catalogues show |
+| --- | --- | --- | --- |
+| `1751560166654211968` | ASASSN-V J205126.55+104809.1 | **Under Review (Known Object)** (was Gold Discovery) | AAVSO VSX and ASAS-SN classify this star as a young stellar object variable, the Gaia DR3 classifier also gives a young-star class, and SIMBAD lists it as an emission-line star. A deep dimming is ordinary in a young star (UX Orionis type), so the reading as a mature dwarf with one dust occultation is in doubt. |
+| `5641622410126712704` | ASASSN-V J085052.79-302319.0 | Gold Discovery | ASAS-SN classifies this star as a young stellar object variable (Jayasinghe et al. 2021), so it is not unstudied; the dipper reading agrees with that class. |
 
 ## Acknowledgements
 
